@@ -1,2 +1,3 @@
 # seilabecirovic.github.io
-A Nerd's Website
+
+Redirects to [seila.me](https://seila.me/).
